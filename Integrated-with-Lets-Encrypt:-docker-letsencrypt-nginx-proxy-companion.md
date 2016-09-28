@@ -1,4 +1,4 @@
-Assume *you have already setup docker-letsencrypt-nginx-proxy-companion correctly*:
+Assume **you have already setup docker-letsencrypt-nginx-proxy-companion correctly**:
 
 Create a folder for Transmission
 ``` bash
@@ -24,7 +24,7 @@ sudo docker run -it --name transmission -p 127.0.0.1:9091:9091 \
             -e "LETSENCRYPT_EMAIL=your@email" \
             -d coeusite/docker-transmission
 ```
-*Remember to change your domain (VIRTUAL_HOST & LETSENCRYPT_HOST), your email (LETSENCRYPT_EMAIL), auth username (TRUSER) and auth passcode (TRPASSWD).*
+**Remember to change your domain (VIRTUAL_HOST & LETSENCRYPT_HOST), your email (LETSENCRYPT_EMAIL), auth username (TRUSER) and auth passcode (TRPASSWD).**
 
 Remember to open firewalld ports：
 ``` bash
