@@ -32,7 +32,7 @@ sudo firewall-cmd --add-port=51413/tcp --add-port=51413/udp --permanent
 sudo firewall-cmd --reload
 ```
 
-Then you should be able to connect to your WebUI by [https://<your.host.name>](https://<your.host.name>).
+Then you should be able to connect to your WebUI by [https://your.host.name](https://your.host.name).
 
 *Optional:* You can install [Transmission Web Control](https://github.com/ronggang/transmission-web-control) by:
 ```bash
