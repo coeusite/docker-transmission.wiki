@@ -1,4 +1,4 @@
-Assume **you have already setup docker-letsencrypt-nginx-proxy-companion correctly**:
+Assume **you have already setup [docker-letsencrypt-nginx-proxy-companion](https://github.com/JrCs/docker-letsencrypt-nginx-proxy-companion) correctly**:
 
 Create a folder for Transmission
 ``` bash
