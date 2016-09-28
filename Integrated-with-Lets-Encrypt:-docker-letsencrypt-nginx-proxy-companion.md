@@ -13,8 +13,8 @@ sudo docker run -it --name transmission -p 127.0.0.1:9091:9091 \
             -e "TR_PEX_ENABLED=false" \
             -e "TR_LPD_ENABLED=false" \
             -e "TR_DHT_ENABLED=false" \
-            -e "TR_DOWNLOAD_DIR=\"/var/lib/transmission-daemon/downloads\"" \
-            -e "TR_INCOMPLETE_DIR=\"/var/lib/transmission-daemon/incomplete\"" \
+            -e "TR_DOWNLOAD_DIR=/var/lib/transmission-daemon/downloads" \
+            -e "TR_INCOMPLETE_DIR=/var/lib/transmission-daemon/incomplete" \
             -e "TR_INCOMPLETE_DIR_ENABLED=true" \
             -e "TRUSER=<Your Username for Auth>" \
             -e "TRPASSWD=<Your Passcode for Auth>" \
